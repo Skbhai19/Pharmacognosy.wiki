@@ -1,0 +1,1 @@
+Copyright 2024 all [Pharmacy Tips ](Https://ddntechy.link) rights reserved.
